@@ -6,14 +6,16 @@ import { LoginPage } from '../pages/LoginPage'
 import { RegisterPage } from '../pages/RegisterPage'
 import { RoomsPage } from '../pages/RoomsPage';
 import { RoomDetailPage } from '../pages/RoomDetailPage';
+import { AdminLocationPage } from '../pages/admin/AdminLocationPage';
 type Fixtures = {
     homePage: HomePage,
     loginPage: LoginPage,
     registerPage:RegisterPage
     // home: HomePage;
-  rooms: RoomsPage;
-  detail: RoomDetailPage;
-}
+    rooms: RoomsPage;
+    detail: RoomDetailPage;
+    adminLocationPage: AdminLocationPage;
+    }
 
 export const test = base.extend<Fixtures>({
     // khi thêm page vào fixture cần thỏa các điều kiện sau:
@@ -27,6 +29,9 @@ export const test = base.extend<Fixtures>({
     },
     registerPage: async({page},use)=>{
         await use(new RegisterPage(page))
+    },
+    adminLocationPage: async ({page}, use) => { // <-- Thêm khởi tạo
+    await use(new AdminLocationPage(page));
     },
     rooms: async ({ page }, use) => { await use(new RoomsPage(page)); },
     detail: async ({ page }, use) => { await use(new RoomDetailPage(page)); },

@@ -7,3 +7,4 @@ test-results/
 /playwright/.cache/
 /playwright/.auth/
 allure-results/
+.admin-session.json

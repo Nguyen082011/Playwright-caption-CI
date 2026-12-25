@@ -15,6 +15,7 @@ type ApiFixtures = {
   locationService: LocationService;
   userService: UserService;
   loginViaApiToUI: (page: Page, email: string, password: string) => Promise<AuthContent>;
+  // loginAsAdminToUI: (page: Page) => Promise<AuthContent>;
 };
 
 export const test = base.extend<ApiFixtures>({

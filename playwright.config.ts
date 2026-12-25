@@ -30,6 +30,8 @@ export default defineConfig({
         video: "retain-on-failure",
     },
   testDir: './tests',
+  globalSetup: './global-setup.ts',       
+  globalTeardown: './global-teardown.ts',
   timeout: Number(process.env.TEST_TIMEOUT_MS ?? 60000),
   expect: {
     timeout: Number(process.env.EXPECT_TIMEOUT_MS ?? 15000)},
