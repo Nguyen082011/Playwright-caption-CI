@@ -1,4 +1,4 @@
-import { expect, test } from "../fixture/fixture"
+import { expect, test } from "../fixtures/fixture"
 import { createData, RegisterInfo } from "../register-data"
 import { registerTestData } from "../register-data"
 test.describe("Đăng ký",()=>{
@@ -7,7 +7,6 @@ test.describe("Đăng ký",()=>{
             await registerPage.openRegisterPopup()
         })
     
-
     test("Đăng ký thành công", async ({registerPage,page})=>{
         const data=createData()
         await registerPage.register(data)
@@ -49,7 +48,4 @@ test.describe("Đăng ký",()=>{
 
     await expect(page.getByText('Vui lòng chọn ngày sinh')).toBeVisible()
 })
-    
-
-
 })

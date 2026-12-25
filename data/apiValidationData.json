@@ -1,0 +1,69 @@
+{
+  "invalidSignInCases": [
+    {
+      "caseName": "Bỏ trống cả email và password",
+      "payload": { "email": "", "password": "" },
+      "expectedStatus": [400, 404]
+    },
+    {
+      "caseName": "Bỏ trống email, có password",
+      "payload": { "email": "", "password": "Password@123" },
+      "expectedStatus": [400, 404]
+    },
+    {
+      "caseName": "Bỏ trống password, có email",
+      "payload": { "email": "tester@gmail.com", "password": "" },
+      "expectedStatus": [400, 404]
+    },
+    {
+      "caseName": "Sai định dạng email (thiếu @ và domain)",
+      "payload": { "email": "invalid-email-format", "password": "Password@123" },
+      "expectedStatus": [400, 404]
+    },
+    {
+      "caseName": "Tài khoản không tồn tại trên hệ thống",
+      "payload": { "email": "non_existent_user_99999@gmail.com", "password": "Password@123" },
+      "expectedStatus": [400, 404]
+    }
+  ],
+  "invalidSignUpCases": [
+    {
+      "caseName": "Bỏ trống trường bắt buộc (email & password rỗng)",
+      "payload": {
+        "name": "Empty Field User",
+        "email": "",
+        "password": "",
+        "phone": "0901234567",
+        "birthday": "01/01/1998",
+        "gender": true
+      },
+      "expectedStatus": [400]
+    },
+    {
+      "caseName": "Sai định dạng email khi đăng ký",
+      "payload": {
+        "name": "Bad Email User",
+        "email": "bad.email.format",
+        "password": "Password@123",
+        "phone": "0901234567",
+        "birthday": "01/01/1998",
+        "gender": true
+      },
+      "expectedStatus": [400]
+    }
+  ],
+  "invalidCommentCases": [
+    {
+      "caseName": "Bỏ trống nội dung bình luận",
+      "noiDung": "",
+      "saoBinhLuan": 5,
+      "expectedStatus": [400]
+    },
+    {
+      "caseName": "Số sao đánh giá vượt quá giới hạn (> 5)",
+      "noiDung": "Đánh giá số sao không hợp lệ",
+      "saoBinhLuan": 10,
+      "expectedStatus": [400]
+    }
+  ]
+}

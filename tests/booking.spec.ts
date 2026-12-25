@@ -1,4 +1,4 @@
-import { test, expect } from '../fixture/fixture';
+import { test, expect } from '../fixtures/fixture';
 import cases from '../data/cases.json' with { type: 'json' };
 const { destinations, room, search,bookingDates } = cases;
 //beforeEach: xử lý logic trước khi chạy test scripts

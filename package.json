@@ -14,7 +14,13 @@
     "booking-write:chromium": "npx playwright test booking --headed --project=chromium",
     "booking:chromium": "npx playwright test booking --headed --project=chromium",
     "test": "npx playwright test --project=chromium",
-    "allure:report": "allure generate allure-results --clean -o allure-report && allure open allure-report && allure open allure-report"
+    "allure:report": "allure generate allure-results --clean -o allure-report && allure open allure-report && allure open allure-report",
+    "//": "chạy test cho API",
+    "test:api": "playwright test tests/api/ --project=chromium",
+    "test:api:smoke": "playwright test tests/api/ --project=chromium --grep @smoke",
+    "test:api:ui": "playwright test tests/api/ --project=chromium --ui",
+    "report:html": "playwright show-report",
+    "report:allure": "allure serve allure-results"
   },
   "keywords": [],
   "author": "",
@@ -22,7 +28,7 @@
   "type": "module",
   "devDependencies": {
     "@playwright/test": "^1.65.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "allure": "^3.34.1",
     "allure-playwright": "^3.16.0"
   },

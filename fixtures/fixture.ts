@@ -1,4 +1,3 @@
-
 // flow:
 // - kế thùa lại object test của playwright và bổ sung các page vào trong test
 import {test as base} from '@playwright/test'

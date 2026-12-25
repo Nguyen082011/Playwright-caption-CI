@@ -1,4 +1,4 @@
-import { test,expect } from "../fixture/fixture"
+import { test,expect } from "../fixtures/fixture"
 import * as allure from "allure-js-commons"
 // describe: tạo các nhóm test case có liên quan nhau
 test.describe('Đăng nhập', () => {

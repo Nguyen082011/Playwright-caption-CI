@@ -1,4 +1,4 @@
-import { test ,expect } from '../fixture/fixture';
+import { test ,expect } from '../fixtures/fixture';
 import cases from '../data/cases.json' with { type: 'json' };
 const { destinations, room, search } = cases;
 for (const destination of destinations) {
