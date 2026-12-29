@@ -10,7 +10,7 @@ async function globalTeardown() {
   if (!fs.existsSync(sessionPath)) return;
 
   const sessionData = JSON.parse(fs.readFileSync(sessionPath, 'utf-8'));
-  const baseUrl = process.env.API_BASE_URL || 'https://cybersoft.edu.vn';
+  const baseUrl = process.env.API_BASE_URL || 'https://airbnbnew.cybersoft.edu.vn';
   const tokenCybersoft =
     process.env.TOKEN_CYBERSOFT ||
     'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ0ZW5Mb3AiOiJUZXN0aW5nIDE4IiwiSGV0SGFuU3RyaW5nIjoiMjAvMDUvMjAyNyIsIkhldEhhblRpbWUiOiIxODEwNzcxMjAwMDAwIiwibmJmIjoxNzg2ODEzMjAwLCJleHAiOjE4MTA5MTg4MDB9.ezp2lx-9YyoAIQHZPz3zhhN1NLp2HZvuTrb811zYslo';

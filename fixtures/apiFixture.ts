@@ -15,7 +15,6 @@ type ApiFixtures = {
   locationService: LocationService;
   userService: UserService;
   loginViaApiToUI: (page: Page, email: string, password: string) => Promise<AuthContent>;
-  // loginAsAdminToUI: (page: Page) => Promise<AuthContent>;
 };
 
 export const test = base.extend<ApiFixtures>({
@@ -42,13 +41,13 @@ export const test = base.extend<ApiFixtures>({
       const auth = new AuthService(request);
       const authData = await auth.loginAndGetToken({ email, password });
 
-      await page.goto('https://cybersoft.edu.vn');
+      await page.goto('/');
       await page.evaluate((data) => {
         localStorage.setItem('user', JSON.stringify(data.user));
         localStorage.setItem('token', data.token);
       }, authData);
-
       await page.reload();
+
       return authData;
     };
     await use(helper);

@@ -1,4 +1,4 @@
-import { test, expect } from '../../fixtures/apiFixture'; // hoặc '../../fixtures/apiFixture'
+import { test, expect } from '../../fixtures/apiFixture';
 import { ApiResponse, UserProfile } from '../../api/types/api.types';
 
 test.describe('API Users (/api/users) - CyberSoftbnb', () => {

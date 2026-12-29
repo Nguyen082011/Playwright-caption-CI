@@ -15,9 +15,9 @@ export class RoomService extends BaseApiClient {
     return this.get('/api/phong-thue/lay-phong-theo-vi-tri', { maViTri: locationId });
   }
 
-  async getAllLocations(): Promise<APIResponse> {
-    return this.get('/api/vi-tri');
-  }
+  // async getAllLocations(): Promise<APIResponse> {
+  //   return this.get('/api/vi-tri');
+  // } //đã có trong LocationService.ts
 
   async createRoom(payload: Omit<RoomItem, 'id'> & { id?: number }): Promise<APIResponse> {
     return this.post('/api/phong-thue', payload);

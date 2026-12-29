@@ -11,18 +11,19 @@ const getAdminCredentials = () => {
 };
 
 test.describe('Admin UI - Quản lý Vị trí (/admin)', () => {
+  const userEmail = process.env.TEST_USER_EMAIL || 'test18@gmail.com';
+  const userPassword = process.env.TEST_USER_PASSWORD || '123456';
+
   test('ADMIN_01 - Bảo mật phân quyền: Tài khoản USER thường không thể truy cập /admin', async ({
     page,
     loginPage,
   }) => {
-    // 1. Mở trang chủ trước khi gọi loginPage.login
-    await page.goto('https://demo5.cybersoft.edu.vn');
+    await page.goto('/', { waitUntil: 'networkidle' });
     await loginPage.openLogoPopup();
-    await loginPage.login('test18@gmail.com', '123456');
+    await loginPage.login(userEmail, userPassword);
     await expect(loginPage.userMenuIcon).toContainText(/testing18/i, { timeout: 15000 });
 
-    // 2. Cố tình truy cập thẳng URL quản trị /admin
-    await page.goto('https://demo5.cybersoft.edu.vn/admin');
+    await page.goto('/admin');
     await expect(page).not.toHaveURL(/\/admin\/location/i, { timeout: 10000 });
   });
 
@@ -36,23 +37,37 @@ test.describe('Admin UI - Quản lý Vị trí (/admin)', () => {
     const initialName = `Biển Mỹ Khê ${uniqueId}`;
     const updatedName = `Biển Mỹ Khê VIP ${uniqueId}`;
 
-    // 1. Mở trang chủ và đăng nhập bằng tài khoản Admin vừa được globalSetup tạo
-    await page.goto('https://demo5.cybersoft.edu.vn');
+    // 1. Đợi trang chủ tải xong toàn bộ JS (networkidle) để tránh lỗi form reload trang khi bấm Login
+    await page.goto('/', { waitUntil: 'networkidle' });
     await loginPage.openLogoPopup();
     await loginPage.login(admin.email, admin.password);
-    // Chờ tên Admin hiển thị trên header (xác nhận Redux & localStorage đã lưu xong phiên Admin)
-    await expect(loginPage.userMenuIcon).toBeVisible({ timeout: 15000 });
 
-    // 2. Truy cập trang quản trị vị trí
+    // 2. Đợi chắc chắn thông tin Admin đã lưu vào localStorage trước khi chuyển trang
+    await expect
+      .poll(
+        async () => {
+          return await page.evaluate(() => {
+            const userStr = localStorage.getItem('user');
+            if (!userStr) return null;
+            try {
+              return JSON.parse(userStr)?.role;
+            } catch {
+              return null;
+            }
+          });
+        },
+        { timeout: 15000 }
+      )
+      .toBe('ADMIN');
+
+    // 3. Truy cập trang quản trị vị trí
     await adminLocationPage.gotoAdminLocation();
 
-    // 3. Thêm mới vị trí -> Tìm kiếm -> Sửa -> Xóa trên UI
+    // 4. Thực hiện luồng CRUD Vị trí trên UI
     await adminLocationPage.createLocationOnUI(initialName, 'Đà Nẵng', 'Việt Nam');
     await adminLocationPage.searchLocation(initialName);
-
     await adminLocationPage.updateLocationName(initialName, updatedName);
     await adminLocationPage.searchLocation(updatedName);
-
     await adminLocationPage.deleteLocation(updatedName);
   });
 });

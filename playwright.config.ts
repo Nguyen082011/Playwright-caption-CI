@@ -1,8 +1,6 @@
 import { defineConfig, devices } from '@playwright/test';
 import dotenv from 'dotenv';
 dotenv.config();
-
-
     
 const browser = process.env.BROWSER ?? 'chromium';
 if (browser !== 'chromium' && browser !== 'firefox' && browser !== 'webkit') {

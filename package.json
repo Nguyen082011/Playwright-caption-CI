@@ -19,6 +19,8 @@
     "test:api": "playwright test tests/api/ --project=chromium",
     "test:api:smoke": "playwright test tests/api/ --project=chromium --grep @smoke",
     "test:api:ui": "playwright test tests/api/ --project=chromium --ui",
+    "test:admin": "playwright test tests/admin/ --project=chromium",
+    "test:api-admin": "playwright test tests/api/ tests/admin/ --project=chromium",
     "report:html": "playwright show-report",
     "report:allure": "allure serve allure-results"
   },
