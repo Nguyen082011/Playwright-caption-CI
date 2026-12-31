@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-31T13:27:47.991Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/users",
+    "payload": {
+      "id": 0,
+      "name": "Comment Admin",
+      "email": "admin_cmt_1798723667907_3961@gmail.com",
+      "password": "Password@123",
+      "phone": "0909888777",
+      "birthday": "20/08/1995",
+      "gender": true,
+      "role": "ADMIN"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "id": 0,
+        "name": "Comment Admin",
+        "email": "admin_cmt_1798723667907_3961@gmail.com",
+        "password": "Password@123",
+        "phone": "0909888777",
+        "birthday": "20/08/1995",
+        "avatar": null,
+        "gender": true,
+        "role": "ADMIN"
+      },
+      "dateTime": "2026-12-31T20:27:25.1975782+07:00"
+    }
+  }
+}

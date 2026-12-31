@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-31T13:27:50.042Z",
+  "request": {
+    "method": "GET",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/phong-thue/257344",
+    "payload": null
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "id": 257344,
+        "tenPhong": "Villa Biển Test 1798723669909_9375",
+        "khach": 4,
+        "phongNgu": 2,
+        "giuong": 2,
+        "phongTam": 2,
+        "moTa": "Phòng nghỉ dưỡng cao cấp đầy đủ tiện nghi",
+        "giaTien": 1200000,
+        "mayGiat": true,
+        "banLa": true,
+        "tivi": true,
+        "dieuHoa": true,
+        "wifi": true,
+        "bep": true,
+        "doXe": true,
+        "hoBoi": true,
+        "banUi": true,
+        "maViTri": 1,
+        "hinhAnh": "https://airbnbnew.cybersoft.edu.vn"
+      },
+      "dateTime": "2026-12-31T20:27:27.2529327+07:00"
+    }
+  }
+}

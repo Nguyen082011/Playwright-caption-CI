@@ -1,0 +1,36 @@
+{
+  "timestamp": "2026-12-31T13:27:49.871Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/phong-thue",
+    "payload": {
+      "id": 0,
+      "tenPhong": "Phòng trái phép 1798723669857",
+      "khach": 2,
+      "phongNgu": 1,
+      "giuong": 1,
+      "phongTam": 1,
+      "moTa": "Test phân quyền User không được tạo phòng",
+      "giaTien": 500000,
+      "mayGiat": true,
+      "banLa": true,
+      "tivi": true,
+      "dieuHoa": true,
+      "wifi": true,
+      "bep": false,
+      "doXe": true,
+      "hoBoi": false,
+      "banUi": true,
+      "maViTri": 1,
+      "hinhAnh": "https://airbnbnew.cybersoft.edu.vn"
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "statusCode": 403,
+      "content": "User không phải quyền admin",
+      "dateTime": "2026-12-31T20:27:27.0813071+07:00"
+    }
+  }
+}

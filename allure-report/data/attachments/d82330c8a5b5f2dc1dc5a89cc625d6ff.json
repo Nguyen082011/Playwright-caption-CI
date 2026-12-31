@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-12-31T13:27:54.948Z",
+  "request": {
+    "method": "DELETE",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/binh-luan/36724",
+    "payload": null
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "message": "Xóa thành công!",
+      "content": null,
+      "dateTime": "2026-12-31T20:27:32.1601491+07:00"
+    }
+  }
+}

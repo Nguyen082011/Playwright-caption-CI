@@ -92,18 +92,36 @@ export class AdminUserPage {
     await expect(this.page.getByText(keyword).first()).toBeVisible({ timeout: 10000 });
   }
 
-    async updateUserName(oldName: string, newName: string): Promise<void> {
+  async updateUserName(oldName: string, newName: string): Promise<void> {
+    // Chờ toast "thêm thành công" biến mất để đảm bảo bảng đã ổn định trước khi bấm Sửa
+    await expect(this.page.locator('.ant-message-notice')).toHaveCount(0, { timeout: 10000 });
+
     const row = this.page.locator('tr', { hasText: oldName }).first();
     const editBtn = row.locator('span[aria-label="edit"], button:has(.anticon-edit), svg').first();
     await editBtn.click();
 
     await expect(this.modalDialog).toBeVisible();
     const editNameInput = this.modalDialog.locator('input:not([disabled]):not([type="password"])').first();
+    // Chờ input có giá trị (chứng tỏ API get user by id đã load xong)
+    await expect(editNameInput).not.toHaveValue('', { timeout: 10000 });
+
     await editNameInput.clear();
     await editNameInput.fill(newName);
 
+    // Fix bug của app CyberSoft: modal Sửa tự điền sai SĐT ("111") và Ngày sinh ("Invalid Date")
+    const phoneEditInput = this.modalDialog.getByPlaceholder('0903 123 123');
+    if ((await phoneEditInput.count()) > 0) {
+      await phoneEditInput.fill('0901234567');
+    }
+    const birthdayEditInput = this.modalDialog.getByPlaceholder('Chọn ngày sinh');
+    if ((await birthdayEditInput.count()) > 0) {
+      await birthdayEditInput.click();
+      await birthdayEditInput.fill('15/08/1998');
+      await birthdayEditInput.press('Enter');
+    }
+
     await this.submitModalButton.click();
-    await expect(this.modalDialog).toBeHidden({ timeout: 10000 });
+    await expect(this.modalDialog).toBeHidden({ timeout: 15000 });
   }
 
   async deleteUser(identifier: string): Promise<void> {

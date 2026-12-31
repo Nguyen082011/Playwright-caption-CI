@@ -1,0 +1,1 @@
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/users/search/test -> Status: 200

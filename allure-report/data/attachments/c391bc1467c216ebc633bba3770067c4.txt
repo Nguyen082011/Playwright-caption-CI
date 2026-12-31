@@ -1,0 +1,7 @@
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/users -> Status: 200
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/auth/signin -> Status: 200
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/vi-tri -> Status: 201
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/vi-tri/26439 -> Status: 200
+[API PUT] https://airbnbnew.cybersoft.edu.vn/api/vi-tri/26439 -> Status: 200
+[API DELETE] https://airbnbnew.cybersoft.edu.vn/api/vi-tri/26439 -> Status: 200
+[API DELETE] https://airbnbnew.cybersoft.edu.vn/api/users -> Status: 200

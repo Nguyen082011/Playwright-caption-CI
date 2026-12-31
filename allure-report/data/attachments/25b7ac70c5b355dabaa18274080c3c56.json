@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-31T13:27:50.227Z",
+  "request": {
+    "method": "GET",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/users/70064",
+    "payload": null
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "id": 70064,
+        "name": "testing18",
+        "email": "test18@gmail.com",
+        "password": "",
+        "phone": "0987654342",
+        "birthday": "2026-08-05T07:57:45.134Z",
+        "avatar": "",
+        "gender": false,
+        "role": "USER"
+      },
+      "dateTime": "2026-12-31T20:27:27.4325798+07:00"
+    }
+  }
+}

@@ -1,0 +1,1 @@
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/vi-tri -> Status: 200

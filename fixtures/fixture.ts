@@ -7,6 +7,7 @@ import { RoomDetailPage } from '../pages/RoomDetailPage';
 import { AdminLocationPage } from '../pages/admin/AdminLocationPage';
 import { AdminUserPage } from '../pages/admin/AdminUserPage';
 import { AdminRoomPage } from '../pages/admin/AdminRoomPage';
+import { AdminBookingPage } from '../pages/admin/AdminBookingPage';
 
 type Fixtures = {
   homePage: HomePage;
@@ -17,6 +18,7 @@ type Fixtures = {
   adminLocationPage: AdminLocationPage;
   adminUserPage: AdminUserPage;
   adminRoomPage: AdminRoomPage;
+  adminBookingPage: AdminBookingPage;
 };
 
 export const test = base.extend<Fixtures>({
@@ -37,6 +39,9 @@ export const test = base.extend<Fixtures>({
   },
   adminRoomPage: async ({ page }, use) => {
     await use(new AdminRoomPage(page));
+  },
+  adminBookingPage: async ({ page }, use) => {
+    await use(new AdminBookingPage(page));
   },
   rooms: async ({ page }, use) => {
     await use(new RoomsPage(page));

@@ -1,0 +1,29 @@
+{
+  "timestamp": "2026-12-31T13:27:49.408Z",
+  "request": {
+    "method": "PUT",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/vi-tri/26439",
+    "payload": {
+      "id": 26439,
+      "tenViTri": "Khu Du Lịch Test 1798723669260_6891 (Updated)",
+      "tinhThanh": "Đà Nẵng",
+      "quocGia": "Việt Nam",
+      "hinhAnh": "https://airbnbnew.cybersoft.edu.vn"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "message": "Cập nhật thành công!",
+      "content": {
+        "id": 26439,
+        "tenViTri": "Khu Du Lịch Test 1798723669260_6891 (Updated)",
+        "tinhThanh": "Đà Nẵng",
+        "quocGia": "Việt Nam",
+        "hinhAnh": "https://airbnbnew.cybersoft.edu.vn"
+      },
+      "dateTime": "2026-12-31T20:27:26.6182224+07:00"
+    }
+  }
+}

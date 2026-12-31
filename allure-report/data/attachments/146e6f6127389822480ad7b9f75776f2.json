@@ -1,0 +1,30 @@
+{
+  "timestamp": "2026-12-31T13:27:46.858Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/dat-phong",
+    "payload": {
+      "maPhong": 1,
+      "ngayDen": "2027-01-10T00:00:00.000Z",
+      "ngayDi": "2027-01-15T00:00:00.000Z",
+      "soLuongKhach": 2,
+      "maNguoiDung": 0
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "statusCode": 201,
+      "message": "Thêm mới thành công!",
+      "content": {
+        "id": 87690,
+        "maPhong": 1,
+        "ngayDen": "2027-01-10T00:00:00",
+        "ngayDi": "2027-01-15T00:00:00",
+        "soLuongKhach": 2,
+        "maNguoiDung": 0
+      },
+      "dateTime": "2026-12-31T20:27:24.0626599+07:00"
+    }
+  }
+}

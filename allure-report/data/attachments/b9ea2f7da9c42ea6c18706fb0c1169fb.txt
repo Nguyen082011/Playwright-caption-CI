@@ -1,0 +1,1 @@
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/auth/signin -> Status: 400

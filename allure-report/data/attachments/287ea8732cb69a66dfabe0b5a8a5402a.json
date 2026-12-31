@@ -1,0 +1,33 @@
+{
+  "timestamp": "2026-12-31T13:27:46.399Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/auth/signup",
+    "payload": {
+      "name": "Auto Tester 1798723666145_1332",
+      "email": "autotest_1798723666145_1332@gmail.com",
+      "password": "Password@123",
+      "phone": "0901234567",
+      "birthday": "15/05/1998",
+      "gender": true
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "id": 0,
+        "name": "Auto Tester 1798723666145_1332",
+        "email": "autotest_1798723666145_1332@gmail.com",
+        "password": "Password@123",
+        "phone": "0901234567",
+        "birthday": "15/05/1998",
+        "avatar": null,
+        "gender": true,
+        "role": "USER"
+      },
+      "dateTime": "2026-12-31T20:27:23.6026109+07:00"
+    }
+  }
+}

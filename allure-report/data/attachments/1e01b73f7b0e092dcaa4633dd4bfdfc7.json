@@ -1,0 +1,19 @@
+{
+  "timestamp": "2026-12-31T13:27:48.653Z",
+  "request": {
+    "method": "DELETE",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/users",
+    "payload": {
+      "id": 75220
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "message": "Xóa thành công!",
+      "content": null,
+      "dateTime": "2026-12-31T20:27:25.8641091+07:00"
+    }
+  }
+}

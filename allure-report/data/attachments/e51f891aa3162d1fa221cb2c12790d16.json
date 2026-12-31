@@ -1,0 +1,23 @@
+{
+  "timestamp": "2026-12-31T13:27:47.060Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/binh-luan",
+    "payload": {
+      "id": 0,
+      "maPhong": 1,
+      "maNguoiBinhLuan": 1,
+      "ngayBinhLuan": "2026-12-31T13:27:46.976Z",
+      "noiDung": "Bình luận không hợp lệ do thiếu token",
+      "saoBinhLuan": 5
+    }
+  },
+  "response": {
+    "status": 403,
+    "body": {
+      "statusCode": 403,
+      "content": "token user hết hạn hoặc không đúng",
+      "dateTime": "2026-12-31T20:27:24.2695135+07:00"
+    }
+  }
+}

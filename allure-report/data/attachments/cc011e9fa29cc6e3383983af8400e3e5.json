@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-31T13:27:47.253Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/binh-luan",
+    "payload": {
+      "id": 0,
+      "maPhong": 1,
+      "maNguoiBinhLuan": 70064,
+      "ngayBinhLuan": "2026-12-31T13:27:47.209Z",
+      "noiDung": "Đánh giá từ User thường (1798723667209)",
+      "saoBinhLuan": 5
+    }
+  },
+  "response": {
+    "status": 201,
+    "body": {
+      "statusCode": 201,
+      "message": "Thêm mới thành công!",
+      "content": {
+        "id": 36722,
+        "maPhong": 1,
+        "maNguoiBinhLuan": 70064,
+        "ngayBinhLuan": "2026-12-31T13:27:47.209Z",
+        "noiDung": "Đánh giá từ User thường (1798723667209)",
+        "saoBinhLuan": 5
+      },
+      "dateTime": "2026-12-31T20:27:24.4586178+07:00"
+    }
+  }
+}

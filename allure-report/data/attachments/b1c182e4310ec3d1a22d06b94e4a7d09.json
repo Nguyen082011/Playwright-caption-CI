@@ -1,0 +1,262 @@
+{
+  "timestamp": "2026-12-31T13:27:49.017Z",
+  "request": {
+    "method": "GET",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/vi-tri",
+    "payload": null
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": [
+        {
+          "id": 1,
+          "tenViTri": "Quận 1",
+          "tinhThanh": "Hồ Chí Minh",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt1.jpg"
+        },
+        {
+          "id": 2,
+          "tenViTri": "Cái Răng",
+          "tinhThanh": "Cần Thơ",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt2.jpg"
+        },
+        {
+          "id": 3,
+          "tenViTri": "Hòn Rùa",
+          "tinhThanh": "Nha Trang",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt3.jpg"
+        },
+        {
+          "id": 4,
+          "tenViTri": "Hoàn Kiếm",
+          "tinhThanh": "Hà Nội",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt4.jpg"
+        },
+        {
+          "id": 5,
+          "tenViTri": "Hòn Tằm",
+          "tinhThanh": "Phú Quốc",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt5.jpg"
+        },
+        {
+          "id": 6,
+          "tenViTri": "Hải Châu",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt6.jpg"
+        },
+        {
+          "id": 7,
+          "tenViTri": "Langbiang",
+          "tinhThanh": "Đà Lạt",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt7.jpg"
+        },
+        {
+          "id": 8,
+          "tenViTri": "Mũi Né",
+          "tinhThanh": "Phan Thiết",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/images/vt8.jpg"
+        },
+        {
+          "id": 18340,
+          "tenViTri": "Quận ba đình",
+          "tinhThanh": "Hà Nội",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/24-08-2026-08-58-57-images-(1).jpg"
+        },
+        {
+          "id": 25337,
+          "tenViTri": "Quận 2",
+          "tinhThanh": "Hồ Chi Minh",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRe-ExUp8uY5kE6YAWZ6Te1j7oAPb_wjyNzE76e7cwW6Q&s=10"
+        },
+        {
+          "id": 25410,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25411,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25412,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25413,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25414,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25415,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25416,
+          "tenViTri": "string",
+          "tinhThanh": "string",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25417,
+          "tenViTri": "",
+          "tinhThanh": "",
+          "quocGia": "string",
+          "hinhAnh": "string"
+        },
+        {
+          "id": 25418,
+          "tenViTri": "",
+          "tinhThanh": "",
+          "quocGia": "",
+          "hinhAnh": ""
+        },
+        {
+          "id": 25419,
+          "tenViTri": "",
+          "tinhThanh": "",
+          "quocGia": "",
+          "hinhAnh": ""
+        },
+        {
+          "id": 25420,
+          "tenViTri": "",
+          "tinhThanh": "",
+          "quocGia": "",
+          "hinhAnh": ""
+        },
+        {
+          "id": 25421,
+          "tenViTri": "",
+          "tinhThanh": "",
+          "quocGia": "",
+          "hinhAnh": ""
+        },
+        {
+          "id": 25422,
+          "tenViTri": "",
+          "tinhThanh": "",
+          "quocGia": "",
+          "hinhAnh": ""
+        },
+        {
+          "id": 26352,
+          "tenViTri": "Khu Du Lịch Test 1798185548563_4202",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn"
+        },
+        {
+          "id": 26365,
+          "tenViTri": "Biển Mỹ Khê 1798221881301_223",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/26-12-2026-01-04-17-location-test.png"
+        },
+        {
+          "id": 26366,
+          "tenViTri": "Biển Mỹ Khê 1798222184496_910",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/26-12-2026-01-09-20-location-test.png"
+        },
+        {
+          "id": 26367,
+          "tenViTri": "Biển Mỹ Khê 1798222304912_982",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/26-12-2026-01-11-21-location-test.png"
+        },
+        {
+          "id": 26368,
+          "tenViTri": "Biển Mỹ Khê VIP 1798222588974_136",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/26-12-2026-01-16-05-location-test.png"
+        },
+        {
+          "id": 26369,
+          "tenViTri": "Biển Mỹ Khê VIP 1798222942976_973",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/26-12-2026-01-21-59-location-test.png"
+        },
+        {
+          "id": 26370,
+          "tenViTri": "Biển Mỹ Khê VIP 1798223355961_435",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/26-12-2026-01-28-53-location-test.png"
+        },
+        {
+          "id": 26388,
+          "tenViTri": "Biển Mỹ Khê 1798707557808_497",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/31-12-2026-03-59-09-location-test.png"
+        },
+        {
+          "id": 26392,
+          "tenViTri": "Biển Mỹ Khê 1798707653862_355",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/31-12-2026-04-00-45-location-test.png"
+        },
+        {
+          "id": 26409,
+          "tenViTri": "Biển Mỹ Khê 1798709816365_879",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/31-12-2026-04-36-45-location-test.png"
+        },
+        {
+          "id": 26411,
+          "tenViTri": "Biển Mỹ Khê 1798710135849_185",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/31-12-2026-04-42-05-location-test.png"
+        },
+        {
+          "id": 26424,
+          "tenViTri": "Biển Mỹ Khê 1798711702420_850",
+          "tinhThanh": "Đà Nẵng",
+          "quocGia": "Việt Nam",
+          "hinhAnh": "https://airbnbnew.cybersoft.edu.vn/avatar/31-12-2026-05-08-13-location-test.png"
+        }
+      ],
+      "dateTime": "2026-12-31T20:27:26.2249537+07:00"
+    }
+  }
+}

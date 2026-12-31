@@ -1,0 +1,2 @@
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/vi-tri -> Status: 200
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/phong-thue -> Status: 200

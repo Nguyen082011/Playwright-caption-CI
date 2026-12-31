@@ -1,0 +1,2 @@
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/auth/signin -> Status: 200
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/phong-thue -> Status: 403

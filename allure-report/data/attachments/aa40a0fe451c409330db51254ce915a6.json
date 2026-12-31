@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-31T13:27:49.331Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/users",
+    "payload": {
+      "id": 0,
+      "name": "Location Admin",
+      "email": "admin_loc_1798723669260_6891@gmail.com",
+      "password": "Password@123",
+      "phone": "0901112223",
+      "birthday": "01/01/1992",
+      "gender": true,
+      "role": "ADMIN"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "id": 0,
+        "name": "Location Admin",
+        "email": "admin_loc_1798723669260_6891@gmail.com",
+        "password": "Password@123",
+        "phone": "0901112223",
+        "birthday": "01/01/1992",
+        "avatar": null,
+        "gender": true,
+        "role": "ADMIN"
+      },
+      "dateTime": "2026-12-31T20:27:26.5403676+07:00"
+    }
+  }
+}

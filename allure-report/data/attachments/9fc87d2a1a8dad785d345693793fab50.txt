@@ -1,0 +1,20 @@
+[API ERROR DETAIL]: {
+  "timestamp": "2026-12-31T13:27:53.334Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/auth/signin",
+    "payload": {
+      "email": "",
+      "password": "Password@123"
+    }
+  },
+  "response": {
+    "status": 400,
+    "body": {
+      "statusCode": 400,
+      "message": "Yêu cầu không hợp lệ!",
+      "content": "Email hoặc mật khẩu không đúng !",
+      "dateTime": "2026-12-31T20:27:30.5378815+07:00"
+    }
+  }
+}

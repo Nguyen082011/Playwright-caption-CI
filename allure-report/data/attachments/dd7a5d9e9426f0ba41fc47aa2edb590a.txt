@@ -1,0 +1,5 @@
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/auth/signup -> Status: 200
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/phong-thue -> Status: 200
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/dat-phong -> Status: 201
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/dat-phong/lay-theo-nguoi-dung/0 -> Status: 200
+[API DELETE] https://airbnbnew.cybersoft.edu.vn/api/dat-phong/87690 -> Status: 200

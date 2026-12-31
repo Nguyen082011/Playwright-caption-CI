@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-31T13:27:53.555Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/auth/signin",
+    "payload": {
+      "email": "invalid-email-format",
+      "password": "Password@123"
+    }
+  },
+  "response": {
+    "status": 400,
+    "body": {
+      "statusCode": 400,
+      "message": "Yêu cầu không hợp lệ!",
+      "content": "Email hoặc mật khẩu không đúng !",
+      "dateTime": "2026-12-31T20:27:30.7668479+07:00"
+    }
+  }
+}

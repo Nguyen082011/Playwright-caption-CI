@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-31T13:27:49.113Z",
+  "request": {
+    "method": "GET",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/vi-tri/phan-trang-tim-kiem",
+    "payload": {
+      "pageIndex": 1,
+      "pageSize": 5,
+      "keyword": "Hồ Chí Minh"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "pageIndex": 1,
+        "pageSize": 5,
+        "totalRow": 0,
+        "keywords": " TenViTri LIKE N'%Hồ Chí Minh%'",
+        "data": []
+      },
+      "dateTime": "2026-12-31T20:27:26.3233141+07:00"
+    }
+  }
+}

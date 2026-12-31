@@ -74,19 +74,40 @@ export class AdminLocationPage {
     await expect(this.page.getByText(keyword).first()).toBeVisible({ timeout: 10000 });
   }
 
+  // async updateLocationName(oldName: string, newName: string): Promise<void> {
+  //   const row = this.page.locator('tr', { hasText: oldName }).first();
+  //   const editBtn = row.locator('span[aria-label="edit"], button:has(.anticon-edit), svg').first();
+  //   await editBtn.click();
+
+  //   await expect(this.modalDialog).toBeVisible();
+  //   const editTenViTriInput = this.modalDialog.locator('input:not([disabled]):not([type="file"])').first();
+  //   await editTenViTriInput.clear();
+  //   await editTenViTriInput.fill(newName);
+  //   await this.submitModalButton.click();
+
+  //   await expect(this.modalDialog).toBeHidden({ timeout: 10000 });
+  // }
+  
   async updateLocationName(oldName: string, newName: string): Promise<void> {
+    await expect(this.page.locator('.ant-message-notice')).toHaveCount(0, { timeout: 10000 });
+
     const row = this.page.locator('tr', { hasText: oldName }).first();
     const editBtn = row.locator('span[aria-label="edit"], button:has(.anticon-edit), svg').first();
     await editBtn.click();
 
     await expect(this.modalDialog).toBeVisible();
-    const editTenViTriInput = this.modalDialog.locator('input:not([disabled]):not([type="file"])').first();
-    await editTenViTriInput.clear();
-    await editTenViTriInput.fill(newName);
-    await this.submitModalButton.click();
+    const editNameInput = this.modalDialog
+      .locator('input:not([disabled]):not([type="file"]):not([type="search"])')
+      .first();
+    await expect(editNameInput).not.toHaveValue('', { timeout: 10000 });
 
-    await expect(this.modalDialog).toBeHidden({ timeout: 10000 });
+    await editNameInput.clear();
+    await editNameInput.fill(newName);
+
+    await this.submitModalButton.click();
+    await expect(this.modalDialog).toBeHidden({ timeout: 15000 });
   }
+
 
   async deleteLocation(locationName: string): Promise<void> {
     const row = this.page.locator('tr', { hasText: locationName }).first();

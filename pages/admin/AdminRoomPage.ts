@@ -110,6 +110,8 @@ export class AdminRoomPage {
   }
 
   async updateRoomName(oldName: string, newName: string): Promise<void> {
+    await expect(this.page.locator('.ant-message-notice')).toHaveCount(0, { timeout: 10000 });
+
     const row = this.page.locator('tr', { hasText: oldName }).first();
     const editBtn = row.locator('span[aria-label="edit"], button:has(.anticon-edit), svg').first();
     await editBtn.click();
@@ -118,11 +120,13 @@ export class AdminRoomPage {
     const editNameInput = this.modalDialog
       .locator('input:not([disabled]):not([type="file"]):not([type="search"])')
       .first();
+    await expect(editNameInput).not.toHaveValue('', { timeout: 10000 });
+
     await editNameInput.clear();
     await editNameInput.fill(newName);
 
     await this.submitModalButton.click();
-    await expect(this.modalDialog).toBeHidden({ timeout: 10000 });
+    await expect(this.modalDialog).toBeHidden({ timeout: 15000 });
   }
 
   async deleteRoom(roomName: string): Promise<void> {

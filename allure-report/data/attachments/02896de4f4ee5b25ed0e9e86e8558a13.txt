@@ -1,0 +1,2 @@
+[API POST] https://airbnbnew.cybersoft.edu.vn/api/auth/signin -> Status: 200
+[API GET] https://airbnbnew.cybersoft.edu.vn/api/users/70064 -> Status: 200

@@ -1,0 +1,35 @@
+{
+  "timestamp": "2026-12-31T13:27:49.976Z",
+  "request": {
+    "method": "POST",
+    "url": "https://airbnbnew.cybersoft.edu.vn/api/users",
+    "payload": {
+      "id": 0,
+      "name": "Room Admin",
+      "email": "admin_room_1798723669909_9375@gmail.com",
+      "password": "Password@123",
+      "phone": "0902223334",
+      "birthday": "10/10/1993",
+      "gender": true,
+      "role": "ADMIN"
+    }
+  },
+  "response": {
+    "status": 200,
+    "body": {
+      "statusCode": 200,
+      "content": {
+        "id": 0,
+        "name": "Room Admin",
+        "email": "admin_room_1798723669909_9375@gmail.com",
+        "password": "Password@123",
+        "phone": "0902223334",
+        "birthday": "10/10/1993",
+        "avatar": null,
+        "gender": true,
+        "role": "ADMIN"
+      },
+      "dateTime": "2026-12-31T20:27:27.1849732+07:00"
+    }
+  }
+}
